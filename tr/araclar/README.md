@@ -2,6 +2,11 @@
 
 [English](../../en/tools/README.md)
 
-`kodlar/` içindeki kütüphanelerle yazılmış küçük `dotnet` konsol araçları; örneğin bir kimlik ve IBAN denetleyici.
+Küçük, kullanıma hazır komut satırı araçları. Her biri tek başına çalışır,
+yalnızca bir klasörü kopyalayıp kullanabilirsiniz.
 Her araç kendi klasöründe durur; README dosyası nasıl derlenip
 çalıştırılacağını gösterir.
+
+| Araç | Ne işe yarar |
+| --- | --- |
+| [yaziyla](yaziyla/) | Tutarları fatura ve çek için Türkçe yazıyla yazar |
