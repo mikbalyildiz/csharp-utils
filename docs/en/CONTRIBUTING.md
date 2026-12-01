@@ -1,6 +1,6 @@
 # Contributing
 
-**English** | [Türkçe](CONTRIBUTING.tr.md)
+**English** | [Türkçe](../tr/CONTRIBUTING.md)
 
 Thanks for taking the time to improve csharp-utils. Bug reports, fixes and new
 helpers are all welcome.
@@ -16,7 +16,7 @@ helpers are all welcome.
    dotnet test
    ```
 
-3. Update the module's README (both `README.md` and `README.tr.md`) if you
+3. Update the module's README and its pages under `docs/en` and `docs/tr` if you
    add or change a public function.
 
 ## Code style
