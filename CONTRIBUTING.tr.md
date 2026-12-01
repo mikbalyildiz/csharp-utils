@@ -1,0 +1,35 @@
+# Katkıda bulunma
+
+[English](CONTRIBUTING.md) | **Türkçe**
+
+csharp-utils projesini geliştirmek için zaman ayırdığınız için teşekkürler. Hata
+bildirimleri, düzeltmeler ve yeni yardımcılar memnuniyetle karşılanır.
+
+## Pull request açmadan önce
+
+1. Küçük bir düzeltmeden büyük her şey için önce bir issue açın; API
+   üzerinde birlikte karar verelim.
+2. Derleyip testleri çalıştırın:
+
+   ```sh
+   dotnet build
+   dotnet test
+   ```
+
+3. Public bir fonksiyon ekler ya da değiştirirseniz modülün README'sini
+   (hem `README.md` hem `README.tr.md`) güncelleyin.
+
+## Kod stili
+
+- Nullable referans tipleri açık ve uyarılar hata sayılır; derleme temiz kalmalı.
+- Her public üyeye bir XML doc yorumu yazın (derleme bunu zorunlu tutar).
+- Dosya kapsamlı (file-scoped) namespace kullanın.
+- Yeni kod, ilgili `tests/` projesinde xUnit testleriyle birlikte gelir.
+- Biçimlendirme `.editorconfig` dosyasına uyar.
+
+## Commit mesajları
+
+Modül adını kapsam olarak kullanan
+[Conventional Commits](https://www.conventionalcommits.org/tr/) biçimi;
+örneğin `feat(extensions): add ToSentenceCase` ya da
+`fix(validation): accept lower-case IBANs`.
