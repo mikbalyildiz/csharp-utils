@@ -12,12 +12,13 @@ bildirimleri, düzeltmeler ve yeni yardımcılar memnuniyetle karşılanır.
 2. Derleyip testleri çalıştırın:
 
    ```sh
-   dotnet build
-   dotnet test
+   dotnet test en/code/CSharp.Utils.sln
+   dotnet test tr/kodlar/CSharp.Utils.sln
    ```
 
-3. Public bir fonksiyon ekler ya da değiştirirseniz modülün README'sini
-   ve `docs/tr` ile `docs/en` altındaki sayfalarını güncelleyin.
+3. Her değişiklik iki ağaca da girer: `en/code` (İngilizce yorumlar) ve
+   `tr/kodlar` (aynı kod, Türkçe yorumlarla). Public bir fonksiyon ekler ya da
+   değiştirirseniz modülün README'sini ikisinde de güncelleyin.
 
 ## Kod stili
 

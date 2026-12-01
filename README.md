@@ -1,11 +1,16 @@
 # csharp-utils
 
-Projelerimde kullandığım küçük .NET kütüphanelerini burada topluyorum. (A home for the small .NET libraries I use across my projects.)
-Exception fırlatmadan hata yönetimi için bir `Result` tipi, günlük extension metotlar ve Türkiye'ye özgü veriler için doğrulama olacak. (There will be a `Result` type for error handling without exceptions, everyday extension methods and validation for Turkish data.)
-Hiçbir bağımlılığı olmayacak. (They will have no dependencies.)
+C# diliyle ilgili kod, araç ve bilgileri tek yerde topladığım depo. (A repository where I collect C# code, tools and knowledge in one place.)
+Her şeyin bir Türkçe bir de İngilizce hali var. (Everything comes in both Turkish and English.)
 
-Hazırlanıyor, kütüphaneler birkaç hafta içinde eklenecek. (Work in progress, the libraries will be added over the next few weeks.)
+```
+tr/    Türkçe: kodlar, araclar, notlar (Turkish: code, tools, notes)
+en/    İngilizce: code, tools, notes (English: code, tools, notes)
+```
 
-Katkı kuralları: [Türkçe](docs/tr/CONTRIBUTING.md) · [English](docs/en/CONTRIBUTING.md) (Contributing guide)
+İlk kodlar bir Result tipi, günlük extension metotlar ve Türkiye verileri için doğrulama olacak. (The first code will be a Result type, everyday extension methods and validation for Turkish data.)
+Hazırlanıyor, içerik önümüzdeki haftalarda eklenecek. (Work in progress, content will be added over the coming weeks.)
+
+Katkı kuralları: [Türkçe](tr/KATKI.md) · [English](en/CONTRIBUTING.md) (Contributing guide)
 
 Lisans: MIT, [LICENSE](LICENSE). (License: MIT.)

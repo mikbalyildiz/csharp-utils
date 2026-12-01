@@ -1,6 +1,6 @@
 # Contributing
 
-**English** | [Türkçe](../tr/CONTRIBUTING.md)
+**English** | [Türkçe](../tr/KATKI.md)
 
 Thanks for taking the time to improve csharp-utils. Bug reports, fixes and new
 helpers are all welcome.
@@ -12,12 +12,13 @@ helpers are all welcome.
 2. Build and run the tests:
 
    ```sh
-   dotnet build
-   dotnet test
+   dotnet test en/code/CSharp.Utils.sln
+   dotnet test tr/kodlar/CSharp.Utils.sln
    ```
 
-3. Update the module's README and its pages under `docs/en` and `docs/tr` if you
-   add or change a public function.
+3. Every change goes into both trees: `en/code` (English comments) and
+   `tr/kodlar` (the same code with Turkish comments). Update the module's
+   README in both when you add or change a public function.
 
 ## Code style
 
