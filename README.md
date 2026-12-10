@@ -15,7 +15,7 @@ Hazırlanıyor, içerik önümüzdeki haftalarda eklenecek. (Work in progress, c
 
 ## Projeler (Projects)
 
-Kopyalayıp hemen çalıştırabileceğin 6 hazır .NET 8 projesi [projeler/](projeler/) klasöründe. (Six ready-to-run .NET 8 projects are in [projeler/](projeler/).)
+Kopyalayıp hemen çalıştırabileceğin 8 hazır .NET 8 projesi [projeler/](projeler/) klasöründe. (Eight ready-to-run .NET 8 projects are in [projeler/](projeler/).)
 
 - [Yoklama](projeler/Yoklama/): öğretmenler için yoklama ve devamsızlık raporu. (Attendance tracker for teachers.)
 - [KitapApi](projeler/KitapApi/): kütüphane için ödünç/iade kurallı Minimal API. (Library Minimal API.)
@@ -23,6 +23,8 @@ Kopyalayıp hemen çalıştırabileceğin 6 hazır .NET 8 projesi [projeler/](pr
 - [SifreAraci](projeler/SifreAraci/): şifre üretme, güç ölçme ve hash. (Password generator and strength checker.)
 - [LogAnaliz](projeler/LogAnaliz/): Nginx/Apache log analizi ve şüpheli istek tespiti. (Access log analyzer.)
 - [Yedekle](projeler/Yedekle/): artımlı yedekleme ve geri yükleme. (Incremental backup tool.)
+- [KodSayaci](projeler/KodSayaci/): dillere göre kod satırı sayacı. (Lines-of-code counter.)
+- [TopluAdlandir](projeler/TopluAdlandir/): önizlemeli ve geri alınabilir toplu yeniden adlandırma. (Batch file renamer.)
 
 Katkı kuralları: [Türkçe](tr/KATKI.md) · [English](en/CONTRIBUTING.md) (Contributing guide)
 

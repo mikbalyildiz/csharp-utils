@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: [Yoklama, KitapApi, Butce, SifreAraci, LogAnaliz, Yedekle]
+        project: [Yoklama, KitapApi, Butce, SifreAraci, LogAnaliz, Yedekle, KodSayaci, TopluAdlandir]
     defaults:
       run:
         working-directory: projeler/${{ matrix.project }}
