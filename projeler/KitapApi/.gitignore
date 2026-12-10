@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+TestResults/
+
+# Runtime data file written by the repository
+src/KitapApi/data/
+kitapapi-data.json

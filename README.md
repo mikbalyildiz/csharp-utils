@@ -13,6 +13,17 @@ Hazırlanıyor, içerik önümüzdeki haftalarda eklenecek. (Work in progress, c
 
 İlk araç [yaziyla](tr/araclar/yaziyla/): tutarları fatura ve çek için Türkçe yazıyla yazan bir komut satırı aracı. (The first tool, [yaziyla](en/tools/yaziyla/), writes amounts in Turkish words for invoices and cheques.)
 
+## Projeler (Projects)
+
+Kopyalayıp hemen çalıştırabileceğin 6 hazır .NET 8 projesi [projeler/](projeler/) klasöründe. (Six ready-to-run .NET 8 projects are in [projeler/](projeler/).)
+
+- [Yoklama](projeler/Yoklama/): öğretmenler için yoklama ve devamsızlık raporu. (Attendance tracker for teachers.)
+- [KitapApi](projeler/KitapApi/): kütüphane için ödünç/iade kurallı Minimal API. (Library Minimal API.)
+- [Butce](projeler/Butce/): gelir/gider ve aylık bütçe raporu. (Personal budget tracker.)
+- [SifreAraci](projeler/SifreAraci/): şifre üretme, güç ölçme ve hash. (Password generator and strength checker.)
+- [LogAnaliz](projeler/LogAnaliz/): Nginx/Apache log analizi ve şüpheli istek tespiti. (Access log analyzer.)
+- [Yedekle](projeler/Yedekle/): artımlı yedekleme ve geri yükleme. (Incremental backup tool.)
+
 Katkı kuralları: [Türkçe](tr/KATKI.md) · [English](en/CONTRIBUTING.md) (Contributing guide)
 
 Lisans: MIT, [LICENSE](LICENSE). (License: MIT.)

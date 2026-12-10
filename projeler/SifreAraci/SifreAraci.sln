@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E50669A8-9B41-4D38-9822-18F74E6C4202}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SifreAraci", "src\SifreAraci\SifreAraci.csproj", "{FA283DD4-CD5E-436B-A9A9-EE3F9840A878}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{B174468D-C8BA-48AB-B863-BC0C539F5050}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SifreAraci.Tests", "tests\SifreAraci.Tests\SifreAraci.Tests.csproj", "{9FFF03C3-1976-40AB-A592-62ECE0B6170B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA283DD4-CD5E-436B-A9A9-EE3F9840A878}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA283DD4-CD5E-436B-A9A9-EE3F9840A878}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA283DD4-CD5E-436B-A9A9-EE3F9840A878}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA283DD4-CD5E-436B-A9A9-EE3F9840A878}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FFF03C3-1976-40AB-A592-62ECE0B6170B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FFF03C3-1976-40AB-A592-62ECE0B6170B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FFF03C3-1976-40AB-A592-62ECE0B6170B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FFF03C3-1976-40AB-A592-62ECE0B6170B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FA283DD4-CD5E-436B-A9A9-EE3F9840A878} = {E50669A8-9B41-4D38-9822-18F74E6C4202}
+		{9FFF03C3-1976-40AB-A592-62ECE0B6170B} = {B174468D-C8BA-48AB-B863-BC0C539F5050}
+	EndGlobalSection
+EndGlobal

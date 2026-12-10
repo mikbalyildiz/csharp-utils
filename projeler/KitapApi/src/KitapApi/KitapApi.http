@@ -1,0 +1,67 @@
+@host = http://localhost:5080
+
+### List books
+GET {{host}}/api/kitaplar
+
+### Get a single book
+GET {{host}}/api/kitaplar/1
+
+### Create a book
+POST {{host}}/api/kitaplar
+Content-Type: application/json
+
+{
+  "baslik": "Bereketli Topraklar Üzerinde",
+  "yazar": "Orhan Kemal",
+  "yil": 1954
+}
+
+### Update a book
+PUT {{host}}/api/kitaplar/11
+Content-Type: application/json
+
+{
+  "baslik": "Bereketli Topraklar Üzerinde",
+  "yazar": "Orhan Kemal",
+  "yil": 1954,
+  "isbn": "9789750807"
+}
+
+### Create a book with invalid data (400 ProblemDetails)
+POST {{host}}/api/kitaplar
+Content-Type: application/json
+
+{ "baslik": "", "yil": 0 }
+
+### Delete a book
+DELETE {{host}}/api/kitaplar/11
+
+### List members
+GET {{host}}/api/uyeler
+
+### Create a member
+POST {{host}}/api/uyeler
+Content-Type: application/json
+
+{
+  "adSoyad": "Zeynep Kaya",
+  "eposta": "zeynep@example.com"
+}
+
+### List loans
+GET {{host}}/api/odunc
+
+### Borrow a book
+POST {{host}}/api/odunc
+Content-Type: application/json
+
+{ "kitapId": 1, "uyeId": 1 }
+
+### Borrow the same book again (409 Conflict)
+POST {{host}}/api/odunc
+Content-Type: application/json
+
+{ "kitapId": 1, "uyeId": 2 }
+
+### Return a loan
+POST {{host}}/api/odunc/1/iade

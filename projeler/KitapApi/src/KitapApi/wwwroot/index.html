@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KitapApi</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+    h1 { margin-bottom: .25rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #ddd; }
+    .lent { color: #b00; }
+    form { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
+    input { padding: .3rem; }
+    #message { min-height: 1.5rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>KitapApi</h1>
+  <p>Küçük kütüphane: kitaplar, üyeler ve ödünç işlemleri.</p>
+
+  <form id="borrow-form">
+    <label>Kitap ID <input id="kitapId" type="number" min="1" required></label>
+    <label>Üye ID <input id="uyeId" type="number" min="1" required></label>
+    <button type="submit">Ödünç ver</button>
+  </form>
+  <div id="message"></div>
+
+  <h2>Kitaplar</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Başlık</th><th>Yazar</th><th>Yıl</th><th>Durum</th></tr></thead>
+    <tbody id="books"></tbody>
+  </table>
+
+  <h2>Ödünçler</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Kitap</th><th>Üye</th><th>Son teslim</th><th>Ücret</th><th></th></tr></thead>
+    <tbody id="loans"></tbody>
+  </table>
+
+  <script>
+    const message = document.getElementById('message');
+
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    async function request(url, options) {
+      const response = await fetch(url, options);
+      const body = response.status === 204 ? null : await response.json();
+      if (!response.ok) throw new Error(body?.detail || body?.title || response.statusText);
+      return body;
+    }
+
+    async function refresh() {
+      const [books, loans] = await Promise.all([request('/api/kitaplar'), request('/api/odunc')]);
+      const lent = new Set(loans.filter(l => l.aktif).map(l => l.kitapId));
+      document.getElementById('books').innerHTML = books.map(b =>
+        `<tr><td>${b.id}</td><td>${escapeHtml(b.baslik)}</td><td>${escapeHtml(b.yazar)}</td><td>${b.yil}</td>
+         <td class="${lent.has(b.id) ? 'lent' : ''}">${lent.has(b.id) ? 'Ödünçte' : 'Rafta'}</td></tr>`).join('');
+      document.getElementById('loans').innerHTML = loans.map(l =>
+        `<tr><td>${l.id}</td><td>${l.kitapId}</td><td>${l.uyeId}</td>
+         <td>${new Date(l.sonTeslimTarihi).toLocaleDateString('tr-TR')}</td><td>${l.gecikmeUcreti} TL</td>
+         <td>${l.aktif ? `<button data-return="${l.id}">İade al</button>` : 'İade edildi'}</td></tr>`).join('');
+    }
+
+    document.getElementById('borrow-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      try {
+        await request('/api/odunc', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ kitapId: +kitapId.value, uyeId: +uyeId.value })
+        });
+        message.textContent = 'Ödünç verildi.';
+      } catch (err) { message.textContent = err.message; }
+      refresh();
+    });
+
+    document.getElementById('loans').addEventListener('click', async e => {
+      const id = e.target.dataset.return;
+      if (!id) return;
+      try {
+        const loan = await request(`/api/odunc/${id}/iade`, { method: 'POST' });
+        message.textContent = `İade alındı. Gecikme ücreti: ${loan.gecikmeUcreti} TL`;
+      } catch (err) { message.textContent = err.message; }
+      refresh();
+    });
+
+    refresh().catch(err => message.textContent = err.message);
+  </script>
+</body>
+</html>
