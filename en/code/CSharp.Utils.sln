@@ -11,6 +11,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{03214867
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharp.Result.Tests", "tests\CSharp.Result.Tests\CSharp.Result.Tests.csproj", "{8CA5D0D8-C96F-45D3-B6A2-49BE4DEEC523}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharp.Extensions", "src\CSharp.Extensions\CSharp.Extensions.csproj", "{B135A704-49B4-46D8-9087-FBC12DF4FC46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharp.Extensions.Tests", "tests\CSharp.Extensions.Tests\CSharp.Extensions.Tests.csproj", "{FB8CB5D0-2778-4C65-883B-3B1FCD6FCB7B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -28,9 +32,19 @@ Global
 		{8CA5D0D8-C96F-45D3-B6A2-49BE4DEEC523}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8CA5D0D8-C96F-45D3-B6A2-49BE4DEEC523}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8CA5D0D8-C96F-45D3-B6A2-49BE4DEEC523}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B135A704-49B4-46D8-9087-FBC12DF4FC46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B135A704-49B4-46D8-9087-FBC12DF4FC46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B135A704-49B4-46D8-9087-FBC12DF4FC46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B135A704-49B4-46D8-9087-FBC12DF4FC46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB8CB5D0-2778-4C65-883B-3B1FCD6FCB7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB8CB5D0-2778-4C65-883B-3B1FCD6FCB7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB8CB5D0-2778-4C65-883B-3B1FCD6FCB7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB8CB5D0-2778-4C65-883B-3B1FCD6FCB7B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{B9632BE8-D526-46AD-89B0-3F1AE714424B} = {92C589FE-D4C9-4043-A16C-8EF49D2C5516}
 		{8CA5D0D8-C96F-45D3-B6A2-49BE4DEEC523} = {03214867-128F-4304-A875-5C3C0C042D4D}
+		{B135A704-49B4-46D8-9087-FBC12DF4FC46} = {92C589FE-D4C9-4043-A16C-8EF49D2C5516}
+		{FB8CB5D0-2778-4C65-883B-3B1FCD6FCB7B} = {03214867-128F-4304-A875-5C3C0C042D4D}
 	EndGlobalSection
 EndGlobal
