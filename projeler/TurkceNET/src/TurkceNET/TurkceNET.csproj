@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- netstandard2.0, Unity ve .NET Framework projelerinde de çalışmasını sağlar. -->
+    <!-- (netstandard2.0 lets it run in Unity and .NET Framework projects too.) -->
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>TurkceNET</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <PackageId>TurkceNET</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Muhammet İkbal YILDIZ</Authors>
+    <Description>Turkish text helpers that work without ICU: casing, sorting, search, slugs and ASCII folding.</Description>
+    <PackageTags>turkish;turkce;text;slug;sorting;culture</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/mikbalyildiz/csharp-utils</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>
